@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <h2>Chat UI</h2>
+    <div id="messages" class="messages"></div>
+
+    <form id="chatForm">
+      <input type="text" id="author" placeholder="Your Name (optional)">
+      <textarea id="content" placeholder="Type a message..." required></textarea>
+      <label>
+        <input type="checkbox" id="is_anonymous"> Post as Anonymous
+      </label>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
